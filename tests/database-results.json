@@ -1,0 +1,6 @@
+{
+  "passed": 14,
+  "engine": "PGlite PostgreSQL",
+  "productionSupabase": false,
+  "livePayment": false
+}

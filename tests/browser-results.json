@@ -1,0 +1,218 @@
+[
+  {
+    "viewport": 360,
+    "route": "home",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 360,
+    "route": "explore",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 360,
+    "route": "cart",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 360,
+    "route": "checkout",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 360,
+    "route": "studio",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 360,
+    "route": "account",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 360,
+    "route": "admin",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 360,
+    "route": "page/privacy",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 360,
+    "offline_fallback": true,
+    "studio_png_export": true,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 390,
+    "route": "home",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 390,
+    "route": "explore",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 390,
+    "route": "cart",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 390,
+    "route": "checkout",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 390,
+    "route": "studio",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 390,
+    "route": "account",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 390,
+    "route": "admin",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 390,
+    "route": "page/privacy",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 390,
+    "offline_fallback": true,
+    "studio_png_export": true,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 768,
+    "route": "home",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 768,
+    "route": "explore",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 768,
+    "route": "cart",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 768,
+    "route": "checkout",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 768,
+    "route": "studio",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 768,
+    "route": "account",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 768,
+    "route": "admin",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 768,
+    "route": "page/privacy",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 768,
+    "offline_fallback": true,
+    "studio_png_export": true,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 1440,
+    "route": "home",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 1440,
+    "route": "explore",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 1440,
+    "route": "cart",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 1440,
+    "route": "checkout",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 1440,
+    "route": "studio",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 1440,
+    "route": "account",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 1440,
+    "route": "admin",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 1440,
+    "route": "page/privacy",
+    "overflow": false,
+    "runtime_errors": []
+  },
+  {
+    "viewport": 1440,
+    "offline_fallback": true,
+    "studio_png_export": true,
+    "runtime_errors": []
+  }
+]

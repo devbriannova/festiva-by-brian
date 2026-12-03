@@ -1,0 +1,21 @@
+{
+  "name": "festiva",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "vercel dev",
+    "test": "node tests/run.cjs",
+    "check": "node --check api/index.js && node --check public/app.js",
+    "test:db": "node tests/db-integration.cjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.120.0"
+  },
+  "devDependencies": {
+    "vercel": "^41.7.0",
+    "@electric-sql/pglite": "0.3.14"
+  }
+}

@@ -1,0 +1,9 @@
+const crypto = require('crypto');
+class HttpError extends Error { constructor(status,message){super(message);this.status=status;} }
+const uuid = value => /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(String(value));
+function phone(value){const p=String(value||'').replace(/[\s()+-]/g,'');const n=p.startsWith('0')?'254'+p.slice(1):p.startsWith('254')?p:'254'+p; if(!/^254[17]\d{8}$/.test(n))throw new HttpError(400,'Enter a valid Kenyan mobile number.');return n;}
+function clean(value,max=200){if(typeof value!=='string'||value.length>max)throw new HttpError(400,'Invalid input.');return value.trim();}
+function escape(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function equal(a,b){const x=Buffer.from(String(a||'')),y=Buffer.from(String(b||''));return x.length===y.length && x.length>0 && crypto.timingSafeEqual(x,y);}
+function uploadType(buffer,mime){if(mime==='image/png')return buffer.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]));if(mime==='image/jpeg')return buffer[0]===255&&buffer[1]===216&&buffer[2]===255;if(mime==='image/webp')return buffer.subarray(0,4).toString()==='RIFF'&&buffer.subarray(8,12).toString()==='WEBP';if(mime==='application/pdf')return buffer.subarray(0,5).toString()==='%PDF-';if(['application/zip','application/x-zip-compressed'].includes(mime))return buffer[0]===80&&buffer[1]===75;return ['text/plain','text/html','text/css','text/javascript','application/json'].includes(mime)&&!buffer.includes(0);}
+module.exports={HttpError,uuid,phone,clean,escape,equal,uploadType};

@@ -1,0 +1,2 @@
+# Third-party software
+The project uses the Supabase JavaScript client (2.120.0), MIT licensed; a pinned browser UMD build is included under public/vendor. Backend dependency versions are locked in package-lock.json. Vercel CLI and PGlite are development/test dependencies. The branding SVG, CSS Christmas artwork, application icons and studio drawing code are original generated assets for this project. Georgia/Arial/Verdana/Segoe UI are requested as device fonts, not redistributed font binaries. Review third-party licenses and your own uploaded content rights before launch.
